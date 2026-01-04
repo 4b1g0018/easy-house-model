@@ -1,0 +1,13 @@
+# Large model files (>100MB)
+models/a_house_model.pkl
+models/b_house_model.pkl
+models/d_house_model.pkl
+models/e_house_model.pkl
+models/f_house_model.pkl
+models/h_house_model.pkl
+models/taiwan_house_model.pkl
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
